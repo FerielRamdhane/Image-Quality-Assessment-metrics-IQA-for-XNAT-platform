@@ -32,6 +32,9 @@ cd subject && bash build.sh eucaim && bash build.sh xnat
 * **1.1.0**: 4D support, many bug fixes, scan and subject level rebuilt on shared code, self-contained EUCAIM images (see each folder's README).
 * **1.0**: first release.
 
+## License
+This repository is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE). You may copy and share the content for non-commercial purposes, with proper attribution, but you may not distribute modified versions or derivative works.
+
 ## Citation
 Cite the code: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24566712.svg)](https://doi.org/10.5281/zenodo.24566712)
 
